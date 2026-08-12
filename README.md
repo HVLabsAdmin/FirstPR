@@ -1,5 +1,7 @@
 # first-pr-practice
 
+![Tests](https://github.com/HVLabsAdmin/FirstPR/actions/workflows/tests.yml/badge.svg)
+
 A tiny greeting utility, used as a sandbox for practicing the GitHub pull
 request workflow.
 
