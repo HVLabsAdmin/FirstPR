@@ -17,3 +17,9 @@ python3 greet.py
 
 `greet(name: str) -> str` — returns a friendly greeting for `name`, or a
 generic greeting if `name` is empty.
+
+## Running tests
+
+```bash
+python3 -m unittest test_greet.py -v
+```
